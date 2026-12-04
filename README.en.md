@@ -341,7 +341,7 @@ Upgrading from decision coverage to multiple condition coverage means adding tes
 
 ### 7-3. Minimum number of test cases for decision coverage
 
-Rule: decision coverage needs only **2 test cases** — one where every decision takes the True path, and one where every decision takes the False path.
+Rule: when every decision is reached on every path, as in this question's flowchart, decision coverage needs only **2 test cases** — one where every decision takes the True path, and one where every decision takes the False path.
 
 For a flowchart with 2 decision nodes:
 
@@ -349,6 +349,8 @@ For a flowchart with 2 decision nodes:
 - Test case 2: both decisions go False
 
 Minimum number of test cases = **2** (it doesn't depend on how many branches there are, only on whether every branch can be covered).
+
+> Note: if a later decision is reached only after a particular outcome of an earlier one, two tests may not be enough. In that case, trace the paths in the flowchart and choose test cases so that each decision's True and False outcomes each appear at least once.
 
 **Related question:** [17 Minimum number of test cases](images/17_判定条件網羅_最小テストケース数.jpeg)
 
